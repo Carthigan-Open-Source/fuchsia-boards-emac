@@ -8,4 +8,7 @@
 # Syntax for OWNERS files can be found at:
 # https://fuchsia-review.googlesource.com/plugins/code-owners/Documentation/backend-find-owners.html#syntax
 
-*
+lijiaming@google.com
+chandarren@google.com
+jcecil@google.com
+chaselatta@google.com

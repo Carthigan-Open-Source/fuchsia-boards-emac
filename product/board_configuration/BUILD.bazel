@@ -1,0 +1,92 @@
+# Copyright 2024 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+load(
+    "@fuchsia_sdk//fuchsia:assembly.bzl",
+    "fuchsia_board_configuration",
+    "fuchsia_board_input_bundle",
+    "fuchsia_prebuilt_board_input_bundle",
+    "fuchsia_prebuilt_package",
+)
+
+package(default_visibility = ["//visibility:public"])
+
+exports_files(glob(["**/*"]))
+
+# For now we use the prebuilt BIBs, but after we have the drivers released from
+# in-tree we will replace this with native BIBs
+fuchsia_prebuilt_board_input_bundle(
+    name = "main_bundle",
+    config = "@vim3_board//:input_bundles/main_bundle/board_input_bundle.json",
+    files = "@vim3_board//:all_files",
+)
+
+fuchsia_prebuilt_board_input_bundle(
+    name = "board_driver",
+    config = "@vim3_board//:input_bundles/devicetree_board_driver/board_input_bundle.json",
+    files = "@vim3_board//:all_files",
+)
+
+fuchsia_prebuilt_board_input_bundle(
+    name = "vulkan_arm_mali",
+    config = "@vim3_board//:input_bundles/vulkan_arm_mali/board_input_bundle.json",
+    files = "@vim3_board//:all_files",
+)
+
+fuchsia_prebuilt_package(
+    name = "rtc_driver",
+    archive = "@rtc//:pcf8563",
+    drivers = [
+        "meta/pcf8563.cm",
+    ],
+)
+
+fuchsia_board_input_bundle(
+    name = "rtc",
+    base_driver_packages = [
+        ":rtc_driver",
+    ],
+)
+
+fuchsia_board_configuration(
+    name = "vim3",
+    board_input_bundles = [
+        ":main_bundle",
+        ":board_driver",
+        ":vulkan_arm_mali",
+        ":rtc",
+    ],
+    board_name = "vim3",
+    devicetree = "@minimal_bundles//:built/artifacts/obj/devicetree/vim3.dtb",
+    filesystems = {
+        "zbi": {
+            "compression": "zstd.max",
+        },
+        "vbmeta": {
+            "key": "LABEL(:vim3_devkey_atx_psk.pem)",
+            "key_metadata": "LABEL(:vim3_dev_atx_metadata.bin)",
+        },
+        "fvm": {
+            "blobfs": {
+                "size_checker_maximum_bytes": 5216665600,
+            },
+            "fastboot_output": {
+                "truncate_to_length": 3439329280,
+            },
+        },
+        "fxfs": {
+            "size_checker_maximum_bytes": 5216665600,
+        },
+    },
+    provided_features = [
+        "fuchsia::bt_transport_uart",
+        "fuchsia::bus_pci",
+        "fuchsia::driver_framework_v2_support",
+        "fuchsia::fan",
+        "fuchsia::mali_gpu",
+        "fuchsia::pmm_checker",
+        "fuchsia::usb_peripheral_support",
+        "fuchsia::wlan_fullmac",
+    ],
+)
