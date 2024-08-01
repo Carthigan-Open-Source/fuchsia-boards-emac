@@ -14,18 +14,71 @@ package(default_visibility = ["//visibility:public"])
 
 exports_files(glob(["**/*"]))
 
-# For now we use the prebuilt BIBs, but after we have the drivers released from
-# in-tree we will replace this with native BIBs
-fuchsia_prebuilt_board_input_bundle(
+DRIVER_TO_PATH_DICT = {
+    "@emac//:adc-buttons/bazel_package.far": "adc-buttons",
+    "@emac//:aml-canvas/package.far": "aml-canvas",
+    "@emac//:aml-cpu/package.far": "aml-cpu",
+    "@emac//:aml-g12-composite/aml-g12-composite-bazel-package.far": "aml-g12-composite",
+    "@emac//:aml-gpio/bazel_package.far": "aml-gpio",
+    "@emac//:aml-gpu-package/aml-gpu-package.far": "aml-gpu",
+    "@emac//:aml-hrtimer/package.far": "aml-hrtimer",
+    "@emac//:aml-i2c/bazel_package.far": "aml-i2c",
+    "@emac//:aml-meson-power/package.far": "aml-meson-power",
+    "@emac//:aml-nna/package.far": "aml-nna",
+    "@emac//:aml-pwm-init/package.far": "aml-pwm-init",
+    "@emac//:aml-pwm-regulator/package.far": "aml-pwm-regulator",
+    "@emac//:aml-pwm/package.far": "aml-pwm",
+    "@emac//:aml-saradc/package.far": "aml-saradc",
+    "@emac//:aml-sdmmc/package.far": "aml-sdmmc",
+    "@emac//:aml-suspend/package.far": "aml-suspend",
+    "@emac//:aml-thermal/package.far": "aml-thermal",
+    "@emac//:aml-trip/package.far": "aml-trip",
+    "@emac//:aml-uart-dfv2/package-dfv2.far": "aml-uart-dfv2",
+    "@emac//:aml-usb-phy/bazel_package.far": "aml-usb-phy",
+    "@emac//:amlogic-display/package.far": "amlogic-display",
+    "@emac//:bus-pci/package.far": "bus-pci",
+    "@emac//:dwc2/package.far": "dwc2",
+    "@emac//:dwmac/package.far": "dwmac",
+    "@emac//:fake-battery/fake-battery.far": "fake-battery",
+    "@emac//:focaltech/package.far": "focaltech",
+    "@emac//:fusb302/package.far": "fusb302",
+    "@emac//:msd-arm-mali/msd-arm-mali.far": "msd-arm-mali",
+    "@emac//:msd-vsi-vip/msd-vsi-vip.far": "msd-vsi-vip",
+    "@emac//:realtek-8211f/package.far": "realtek-8211f",
+    "@emac//:ti-tca6408a/package.far": "ti-tca6408a",
+    "@emac//:vim3-clk/bazel_package.far": "vim3-clk",
+    "@emac//:vim3-devicetree/bazel_package.far": "vim3-devicetree",
+    "@emac//:vim3-display-detect/package.far": "vim3-display-detect",
+    "@emac//:vim3-mcu/package.far": "vim3-mcu",
+    "@emac//:vim3-pwm-backlight/package.far": "vim3-pwm-backlight",
+    "@emac//:xhci/package.far": "xhci",
+}
+
+[
+    fuchsia_prebuilt_package(
+        name = driver + "_driver",
+        archive = path,
+        drivers = [
+            "meta/" + driver + ".cm",
+        ],
+    )
+    for path, driver in DRIVER_TO_PATH_DICT.items()
+]
+
+fuchsia_board_input_bundle(
     name = "main_bundle",
-    config = "@vim3_board//:input_bundles/main_bundle/board_input_bundle.json",
-    files = "@vim3_board//:all_files",
+    base_driver_packages = [
+        ":" + driver + "_driver"
+        for driver in DRIVER_TO_PATH_DICT.values()
+        if driver != "vim3-devicetree"
+    ],
 )
 
-fuchsia_prebuilt_board_input_bundle(
+fuchsia_board_input_bundle(
     name = "board_driver",
-    config = "@vim3_board//:input_bundles/devicetree_board_driver/board_input_bundle.json",
-    files = "@vim3_board//:all_files",
+    base_driver_packages = [
+        ":vim3-devicetree_driver",
+    ],
 )
 
 fuchsia_prebuilt_board_input_bundle(

@@ -146,3 +146,10 @@ cipd_repository(
     ensure_file = "//manifests:rtc.ensure",
     exports_files = True,
 )
+
+cipd_repository(
+    name = "emac",
+    cipd_bin = "@cipd_tool//:cipd",
+    ensure_file = "//manifests:emac.ensure",
+    exports_files = True,
+)
