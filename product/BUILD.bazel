@@ -17,8 +17,8 @@ fuchsia_platform_artifacts(
 )
 
 fuchsia_product_image(
-    name = "test_product.vim3.image",
-    board_config = "//product/board_configuration:vim3",
+    name = "minimal.emac.image",
+    board_config = "//product/board_configuration:emac",
     platform_artifacts = ":platform_aibs",
     product_config = "//product/product_configuration:product_config",
 )
@@ -30,9 +30,9 @@ genrule(
 )
 
 fuchsia_product_bundle(
-    name = "test_product.vim3",
-    board_name = "vim3",
-    main = ":test_product.vim3.image",
+    name = "minimal.emac",
+    board_name = "emac",
+    main = ":minimal.emac.image",
     partitions_config = "//product/partition_configuration:vim3",
     product_bundle_name = "test_product",
     repository_keys = "//product/keys",

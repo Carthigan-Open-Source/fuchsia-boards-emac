@@ -103,14 +103,14 @@ fuchsia_board_input_bundle(
 )
 
 fuchsia_board_configuration(
-    name = "vim3",
+    name = "emac",
     board_input_bundles = [
         ":main_bundle",
         ":board_driver",
         ":vulkan_arm_mali",
         ":rtc",
     ],
-    board_name = "vim3",
+    board_name = "emac",
     devicetree = "@minimal_bundles//:built/artifacts/obj/devicetree/vim3.dtb",
     filesystems = {
         "zbi": {

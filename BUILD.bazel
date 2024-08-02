@@ -4,17 +4,25 @@
 
 load(
     "@fuchsia_infra//infra:infra.bzl",
+    "fuchsia_assembly_configuration_cipd_release",
     "fuchsia_builder_group",
+)
+
+fuchsia_assembly_configuration_cipd_release(
+    name = "board_emac_release",
+    pkg_name = "fuchsia/assembly/boards/emac",
+    dir = "//product/board_configuration:emac",
 )
 
 # buildifier: leave-alone
 fuchsia_builder_group(
     name = "infra",
     build_only = [
-        "//product:test_product.vim3",
+        "//product:minimal.emac",
     ],
     test_groups = [
     ],
     cipd_uploads = [
+        ":board_emac_release",
     ],
 )
