@@ -148,6 +148,13 @@ cipd_repository(
 )
 
 cipd_repository(
+    name = "mali_gpu",
+    cipd_bin = "@cipd_tool//:cipd",
+    ensure_file = "//manifests:mali_gpu.ensure",
+    exports_files = True,
+)
+
+cipd_repository(
     name = "emac",
     cipd_bin = "@cipd_tool//:cipd",
     ensure_file = "//manifests:emac.ensure",

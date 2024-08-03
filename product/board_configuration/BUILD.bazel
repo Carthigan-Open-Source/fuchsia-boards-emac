@@ -6,7 +6,6 @@ load(
     "@fuchsia_sdk//fuchsia:assembly.bzl",
     "fuchsia_board_configuration",
     "fuchsia_board_input_bundle",
-    "fuchsia_prebuilt_board_input_bundle",
     "fuchsia_prebuilt_package",
 )
 
@@ -81,10 +80,16 @@ fuchsia_board_input_bundle(
     ],
 )
 
-fuchsia_prebuilt_board_input_bundle(
+fuchsia_prebuilt_package(
+    name = "vulkan_arm_mali_driver",
+    archive = "@mali_gpu//:libvulkan_arm_mali_72120000.far",
+)
+
+fuchsia_board_input_bundle(
     name = "vulkan_arm_mali",
-    config = "@vim3_board//:input_bundles/vulkan_arm_mali/board_input_bundle.json",
-    files = "@vim3_board//:all_files",
+    base_packages = [
+        ":vulkan_arm_mali_driver",
+    ],
 )
 
 fuchsia_prebuilt_package(
