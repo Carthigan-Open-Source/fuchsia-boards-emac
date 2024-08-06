@@ -10,8 +10,20 @@ load(
 
 fuchsia_assembly_configuration_cipd_release(
     name = "board_emac_release",
-    pkg_name = "fuchsia/assembly/boards/emac",
     dir = "//product/board_configuration:emac",
+    pkg_name = "fuchsia/assembly/boards/emac",
+)
+
+fuchsia_assembly_configuration_cipd_release(
+    name = "emac_main_bundle_release",
+    dir = "//product/board_configuration:main_bundle",
+    pkg_name = "fuchsia/assembly/boards/bibs/main_bundle",
+)
+
+fuchsia_assembly_configuration_cipd_release(
+    name = "emac_board_driver_release",
+    dir = "//product/board_configuration:board_driver",
+    pkg_name = "fuchsia/assembly/boards/bibs/board_driver",
 )
 
 # buildifier: leave-alone
@@ -24,5 +36,7 @@ fuchsia_builder_group(
     ],
     cipd_uploads = [
         ":board_emac_release",
+        ":emac_main_bundle_release",
+        ":emac_board_driver_release",
     ],
 )
