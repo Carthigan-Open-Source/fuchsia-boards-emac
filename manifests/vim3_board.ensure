@@ -1,2 +1,2 @@
 $ResolvedVersions vim3_board.resolved
-fuchsia/assembly/boards/vim3 version:22.20240731.0.1
+fuchsia/assembly/boards/vim3 git_revision:0ef78a34cad5c698d34ace9c53889d242c0dd61e
