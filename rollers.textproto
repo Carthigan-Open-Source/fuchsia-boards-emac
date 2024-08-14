@@ -115,7 +115,7 @@ rollers: [
           }
         ]
         tag: "git_revision"
-        ref: "integration"
+        ref: "latest"
       }
       schedule: "with 2h interval"
     },
@@ -129,7 +129,7 @@ rollers: [
           }
         ]
         tag: "git_revision"
-        ref: "integration"
+        ref: "latest"
       }
       schedule: "with 2h interval"
     }
