@@ -132,6 +132,9 @@ fuchsia_board_configuration(
             "fastboot_output": {
                 "truncate_to_length": 3439329280,
             },
+            "sparse_output": {
+
+            },
         },
         "fxfs": {
             "size_checker_maximum_bytes": 5216665600,
