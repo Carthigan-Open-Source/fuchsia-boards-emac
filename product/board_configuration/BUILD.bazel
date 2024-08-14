@@ -64,18 +64,28 @@ DRIVER_TO_PATH_DICT = {
     for path, driver in DRIVER_TO_PATH_DICT.items()
 ]
 
+BASE_DRIVERS = [
+    "msd-arm-mali",
+    "msd-vsi-vip",
+    "fake-battery",
+]
+
 fuchsia_board_input_bundle(
     name = "main_bundle",
-    base_driver_packages = [
+    bootfs_driver_packages = [
         ":" + driver + "_driver"
         for driver in DRIVER_TO_PATH_DICT.values()
-        if driver != "vim3-devicetree"
+        if driver != "vim3-devicetree" and driver not in BASE_DRIVERS
+    ],
+    base_driver_packages = [
+        ":" + driver + "_driver"
+        for driver in BASE_DRIVERS
     ],
 )
 
 fuchsia_board_input_bundle(
     name = "board_driver",
-    base_driver_packages = [
+    bootfs_driver_packages = [
         ":vim3-devicetree_driver",
     ],
 )
