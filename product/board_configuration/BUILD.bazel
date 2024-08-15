@@ -16,6 +16,7 @@ exports_files(glob(["**/*"]))
 DRIVER_TO_PATH_DICT = {
     "@emac//:adc-buttons/bazel_package.far": "adc-buttons",
     "@emac//:aml-canvas/package.far": "aml-canvas",
+    "@emac//:aml-ethernet/package.far": "aml-ethernet",
     "@emac//:aml-cpu/package.far": "aml-cpu",
     "@emac//:aml-g12-composite/aml-g12-composite-bazel-package.far": "aml-g12-composite",
     "@emac//:aml-gpio/bazel_package.far": "aml-gpio",
@@ -88,6 +89,8 @@ fuchsia_board_input_bundle(
     bootfs_driver_packages = [
         ":vim3-devicetree_driver",
     ],
+    power_manager_config = "config/power_manager_config.json5",
+    thermal_config = "config/thermal_config.json5",
 )
 
 fuchsia_prebuilt_package(
@@ -142,8 +145,6 @@ fuchsia_board_configuration(
             "fastboot_output": {
                 "truncate_to_length": 3439329280,
             },
-            "sparse_output": {
-            },
         },
         "fxfs": {
             "size_checker_maximum_bytes": 5216665600,
@@ -159,26 +160,4 @@ fuchsia_board_configuration(
         "fuchsia::usb_peripheral_support",
         "fuchsia::wlan_fullmac",
     ],
-    kernel = {
-        "contiguous_physical_pages": True,
-    },
-    platform = {
-        "connectivity": {
-            "network": {
-                "netsvc_interface": "/dwmac-ff3f0000_group/dwmac/Designware-MAC/netdevice-migration/network-device",
-            },
-        },
-        "development_support": {
-            "enable_debug_access_port_for_soc": "amlogic-a311d",
-        },
-        "sysmem_defaults": {
-            "contiguous_guard_pages_unused": False,
-            "contiguous_memory_size": {
-                "fixed": 209715200,
-            },
-            "protected_memory_size": {
-                "fixed": 0,
-            },
-        },
-    },
 )

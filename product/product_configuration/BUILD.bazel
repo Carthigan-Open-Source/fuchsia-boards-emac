@@ -37,7 +37,7 @@ fuchsia_product_configuration(
         },
         "product": {
             "build_info": {
-                "name": "test_product",
+                "name": "minimal",
                 "version": "LABEL(@//product:version_file.txt)",
                 "jiri_snapshot": "LABEL(jiri_snapshot.xml)",
                 "latest_commit_date": "LABEL(@//product:version_file.txt)",

@@ -28,6 +28,7 @@ rollers: [
           {
             path: "manifests/emac.ensure"
             packages: [
+                "fuchsia/drivers/emac/aml-ethernet",
                 "fuchsia/drivers/emac/adc-buttons",
                 "fuchsia/drivers/emac/aml-canvas",
                 "fuchsia/drivers/emac/aml-cpu",

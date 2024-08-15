@@ -13,6 +13,10 @@ fuchsia/drivers/emac/aml-cpu
 	git_revision:488aad30dcb56cf56df3351431161ce18d5b4dc5
 	n4lu_kRfMUn-OA1iN7NpqDQ_GRLCGpMqElTcGKewQsIC
 
+fuchsia/drivers/emac/aml-ethernet
+	git_revision:488aad30dcb56cf56df3351431161ce18d5b4dc5
+	3HfOI7jAXXnsKNFIlNMLzTUTg2Q6WDabCChoR2dg2CIC
+
 fuchsia/drivers/emac/aml-g12-composite
 	git_revision:488aad30dcb56cf56df3351431161ce18d5b4dc5
 	hnJV_SEGsMi1jJPojaqzNXOPtF6CBjZxhSgLJ5kekuEC

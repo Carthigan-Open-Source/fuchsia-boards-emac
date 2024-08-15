@@ -1,5 +1,7 @@
 $ResolvedVersions emac.resolved
 
+@Subdir aml-ethernet
+fuchsia/drivers/emac/aml-ethernet git_revision:488aad30dcb56cf56df3351431161ce18d5b4dc5
 
 @Subdir adc-buttons
 fuchsia/drivers/emac/adc-buttons git_revision:488aad30dcb56cf56df3351431161ce18d5b4dc5
