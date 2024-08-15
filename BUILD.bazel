@@ -4,8 +4,10 @@
 
 load(
     "@fuchsia_infra//infra:infra.bzl",
+    "FUCHSIA_TEST_TARGET",
     "fuchsia_assembly_configuration_cipd_release",
     "fuchsia_builder_group",
+    "fuchsia_test_group",
 )
 
 fuchsia_assembly_configuration_cipd_release(
@@ -26,13 +28,20 @@ fuchsia_assembly_configuration_cipd_release(
     pkg_name = "fuchsia/assembly/boards/bibs/board_driver",
 )
 
+fuchsia_test_group(
+    name = "tests_vim3",
+    product_bundle = "//product:minimal.emac",
+    test_target = FUCHSIA_TEST_TARGET.VIM3,
+    deps = [],
+)
+
 # buildifier: leave-alone
 fuchsia_builder_group(
     name = "infra",
     build_only = [
-        "//product:minimal.emac",
     ],
     test_groups = [
+        ":tests_vim3",
     ],
     cipd_uploads = [
         ":board_emac_release",
