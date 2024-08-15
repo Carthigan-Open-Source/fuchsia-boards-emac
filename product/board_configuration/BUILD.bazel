@@ -38,11 +38,11 @@ DRIVER_TO_PATH_DICT = {
     "@emac//:bus-pci/package.far": "bus-pci",
     "@emac//:dwc2/package.far": "dwc2",
     "@emac//:dwmac/package.far": "dwmac",
-    "@emac//:fake-battery/fake-battery.far": "fake-battery",
+    "@emac//:fake-battery/fake-battery.far": "fake_battery",
     "@emac//:focaltech/package.far": "focaltech",
     "@emac//:fusb302/package.far": "fusb302",
-    "@emac//:msd-arm-mali/msd-arm-mali.far": "msd-arm-mali",
-    "@emac//:msd-vsi-vip/msd-vsi-vip.far": "msd-vsi-vip",
+    "@emac//:msd-arm-mali/msd-arm-mali.far": "msd_arm",
+    "@emac//:msd-vsi-vip/msd-vsi-vip.far": "libmsd_vsi",
     "@emac//:realtek-8211f/package.far": "realtek-8211f",
     "@emac//:ti-tca6408a/package.far": "ti-tca6408a",
     "@emac//:vim3-clk/bazel_package.far": "vim3-clk",
@@ -65,9 +65,9 @@ DRIVER_TO_PATH_DICT = {
 ]
 
 BASE_DRIVERS = [
-    "msd-arm-mali",
-    "msd-vsi-vip",
-    "fake-battery",
+    "msd_arm",
+    "libmsd_vsi",
+    "fake_battery",
 ]
 
 fuchsia_board_input_bundle(
@@ -143,7 +143,6 @@ fuchsia_board_configuration(
                 "truncate_to_length": 3439329280,
             },
             "sparse_output": {
-
             },
         },
         "fxfs": {
