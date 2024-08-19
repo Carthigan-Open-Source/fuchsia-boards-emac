@@ -19,13 +19,13 @@ fuchsia_assembly_configuration_cipd_release(
 fuchsia_assembly_configuration_cipd_release(
     name = "emac_main_bundle_release",
     dir = "//product/board_configuration:main_bundle",
-    pkg_name = "fuchsia/assembly/boards/bibs/main_bundle",
+    pkg_name = "fuchsia/assembly/board_input_bundles/emac/main_bundle",
 )
 
 fuchsia_assembly_configuration_cipd_release(
     name = "emac_board_driver_release",
     dir = "//product/board_configuration:board_driver",
-    pkg_name = "fuchsia/assembly/boards/bibs/board_driver",
+    pkg_name = "fuchsia/assembly/board_input_bundles/emac/board_driver",
 )
 
 fuchsia_test_group(
