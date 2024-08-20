@@ -7,6 +7,7 @@ load(
     "FUCHSIA_TEST_TARGET",
     "fuchsia_assembly_configuration_cipd_release",
     "fuchsia_builder_group",
+    "fuchsia_file_cipd_release",
     "fuchsia_test_group",
 )
 
@@ -28,6 +29,14 @@ fuchsia_assembly_configuration_cipd_release(
     pkg_name = "fuchsia/assembly/board_input_bundles/emac/board_driver",
 )
 
+fuchsia_file_cipd_release(
+    name = "devicetree_release",
+    files = [
+        "@minimal_bundles//:built/artifacts/obj/devicetree/vim3.dtb",
+    ],
+    pkg_name = "fuchsia/assembly/board_input_bundles/emac/devicetree",
+)
+
 fuchsia_test_group(
     name = "tests_vim3",
     product_bundle = "//product:minimal.emac",
@@ -47,5 +56,6 @@ fuchsia_builder_group(
         ":board_emac_release",
         ":emac_main_bundle_release",
         ":emac_board_driver_release",
+        ":devicetree_release",
     ],
 )
