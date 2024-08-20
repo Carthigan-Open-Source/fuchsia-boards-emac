@@ -34,6 +34,9 @@ fuchsia_product_configuration(
                     INPUT_DEVICE_TYPE.TOUCHSCREEN,
                 ],
             },
+            "development_support": {
+                "include_netsvc": True,
+            },
         },
         "product": {
             "build_info": {
