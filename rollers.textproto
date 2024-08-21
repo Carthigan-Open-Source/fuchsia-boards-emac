@@ -50,7 +50,6 @@ rollers: [
                 "fuchsia/drivers/emac/aml-uart-dfv2",
                 "fuchsia/drivers/emac/aml-usb-phy",
                 "fuchsia/drivers/emac/amlogic-display",
-                "fuchsia/drivers/emac/bus-pci",
                 "fuchsia/drivers/emac/dwc2",
                 "fuchsia/drivers/emac/dwmac",
                 "fuchsia/drivers/emac/fake-battery",

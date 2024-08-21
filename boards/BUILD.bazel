@@ -36,7 +36,6 @@ DRIVER_TO_PATH_DICT = {
     "@emac//:aml-uart-dfv2/package-dfv2.far": "aml-uart-dfv2",
     "@emac//:aml-usb-phy/bazel_package.far": "aml-usb-phy",
     "@emac//:amlogic-display/package.far": "amlogic-display",
-    "@emac//:bus-pci/package.far": "bus-pci",
     "@emac//:dwc2/package.far": "dwc2",
     "@emac//:dwmac/package.far": "dwmac",
     "@emac//:fake-battery/fake-battery.far": "fake_battery",
