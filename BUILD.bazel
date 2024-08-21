@@ -13,19 +13,19 @@ load(
 
 fuchsia_assembly_configuration_cipd_release(
     name = "board_emac_release",
-    dir = "//product/board_configuration:emac",
+    dir = "//boards:emac",
     pkg_name = "fuchsia/assembly/boards/emac",
 )
 
 fuchsia_assembly_configuration_cipd_release(
     name = "emac_main_bundle_release",
-    dir = "//product/board_configuration:main_bundle",
+    dir = "//boards:main_bundle",
     pkg_name = "fuchsia/assembly/board_input_bundles/emac/main_bundle",
 )
 
 fuchsia_assembly_configuration_cipd_release(
     name = "emac_board_driver_release",
-    dir = "//product/board_configuration:board_driver",
+    dir = "//boards:board_driver",
     pkg_name = "fuchsia/assembly/board_input_bundles/emac/board_driver",
 )
 
@@ -39,7 +39,7 @@ fuchsia_file_cipd_release(
 
 fuchsia_test_group(
     name = "tests_vim3",
-    product_bundle = "//product:minimal.emac",
+    product_bundle = "//products:minimal.emac",
     test_target = FUCHSIA_TEST_TARGET.VIM3,
     deps = [],
 )

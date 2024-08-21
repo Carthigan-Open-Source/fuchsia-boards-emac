@@ -6,7 +6,9 @@ load(
     "@fuchsia_sdk//fuchsia:assembly.bzl",
     "BUILD_TYPES",
     "INPUT_DEVICE_TYPE",
+    "fuchsia_product_bundle",
     "fuchsia_product_configuration",
+    "fuchsia_product_image",
 )
 
 package(default_visibility = ["//visibility:public"])
@@ -41,11 +43,35 @@ fuchsia_product_configuration(
         "product": {
             "build_info": {
                 "name": "minimal",
-                "version": "LABEL(@//product:version_file.txt)",
+                "version": "LABEL(version_file.txt)",
                 "jiri_snapshot": "LABEL(jiri_snapshot.xml)",
-                "latest_commit_date": "LABEL(@//product:version_file.txt)",
-                "minimum_utc_stamp": "LABEL(@//product:version_file.txt)",
+                "latest_commit_date": "LABEL(version_file.txt)",
+                "minimum_utc_stamp": "LABEL(version_file.txt)",
             },
         },
     },
+)
+
+fuchsia_product_image(
+    name = "minimal.emac.image",
+    board_config = "//boards:emac",
+    platform_artifacts = "//platform:platform_aibs",
+    product_config = ":product_config",
+)
+
+genrule(
+    name = "update_version_file",
+    outs = ["version_file.txt"],
+    cmd = "date +%s > $@",
+)
+
+fuchsia_product_bundle(
+    name = "minimal.emac",
+    board_name = "emac",
+    main = ":minimal.emac.image",
+    partitions_config = "//boards/partitions:emac",
+    product_bundle_name = "minimal.emac",
+    repository_keys = "//products/keys",
+    update_epoch = "1",
+    update_version_file = ":version_file.txt",
 )

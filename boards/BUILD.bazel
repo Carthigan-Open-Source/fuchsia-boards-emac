@@ -135,8 +135,8 @@ fuchsia_board_configuration(
             "compression": "zstd.max",
         },
         "vbmeta": {
-            "key": "LABEL(:vim3_devkey_atx_psk.pem)",
-            "key_metadata": "LABEL(:vim3_dev_atx_metadata.bin)",
+            "key": "LABEL(:keys/vim3_devkey_atx_psk.pem)",
+            "key_metadata": "LABEL(:keys/vim3_dev_atx_metadata.bin)",
         },
         "fvm": {
             "blobfs": {
