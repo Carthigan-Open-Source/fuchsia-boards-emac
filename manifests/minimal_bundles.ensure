@@ -1,3 +1,3 @@
 $ResolvedVersions minimal_bundles.resolved
 $VerifiedPlatform linux-amd64 linux-arm64 mac-amd64 windows-amd64
-fuchsia/assembly/inputs/minimal.arm64 git_revision:b8b6ac2cb71b5c89a4f3e0c3da52cbab963fbaaa
+fuchsia/assembly/inputs/minimal.arm64 git_revision:34f8978af810bcb8d1afad91b7f1b764fe6c1a13
