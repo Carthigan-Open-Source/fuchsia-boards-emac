@@ -6,9 +6,9 @@ load(
     "@fuchsia_sdk//fuchsia:assembly.bzl",
     "BUILD_TYPES",
     "INPUT_DEVICE_TYPE",
+    "fuchsia_product",
     "fuchsia_product_bundle",
     "fuchsia_product_configuration",
-    "fuchsia_product_image",
 )
 
 package(default_visibility = ["//visibility:public"])
@@ -52,7 +52,7 @@ fuchsia_product_configuration(
     },
 )
 
-fuchsia_product_image(
+fuchsia_product(
     name = "minimal.emac.image",
     board_config = "//boards:emac",
     platform_artifacts = "//platform:platform_aibs",
