@@ -8,7 +8,7 @@ load(
 )
 
 fuchsia_prebuilt_partitions_configuration(
-    name = "emac",
+    name = "vim3",
     files = "@vim3_partitions//:all_files",
     visibility = ["//visibility:public"],
 )
