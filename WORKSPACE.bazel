@@ -37,6 +37,17 @@ python_register_toolchains(
 )
 
 local_repository(
+    name = "platforms",
+    path = "third_party/platforms",
+)
+
+load("@platforms//host:extension.bzl", "host_platform_repo")
+
+host_platform_repo(
+    name = "host_platforms",
+)
+
+local_repository(
     name = "fuchsia_infra",
     path = "third_party/fuchsia-infra-bazel-rules",
 )

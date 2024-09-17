@@ -1,3 +1,6 @@
 [submodule "third_party/fuchsia-infra-bazel-rules"]
 	path = third_party/fuchsia-infra-bazel-rules
 	url = https://fuchsia.googlesource.com/fuchsia-infra-bazel-rules
+[submodule "third_party/platforms"]
+	path = third_party/platforms
+	url = https://fuchsia.googlesource.com/third_party/github.com/bazelbuild/platforms
