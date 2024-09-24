@@ -97,10 +97,6 @@ fuchsia/drivers/emac/dwmac
 	git_revision:072c166c46bb2c42aac09fb3157f6bb282b5d9d7
 	wGO9DRlbVxf2c3HowxMm48tDyEmRnPn12NPh290T3gIC
 
-fuchsia/drivers/emac/fake-battery
-	git_revision:072c166c46bb2c42aac09fb3157f6bb282b5d9d7
-	su9q3T4-150s7AzSbfynGEjbd2d8mIcKc4B8LDz5cOAC
-
 fuchsia/drivers/emac/focaltech
 	git_revision:072c166c46bb2c42aac09fb3157f6bb282b5d9d7
 	_ilqIKNzaoQ7YGgGr5O7gXDjHs-NhPzh7B1z5UPAdg4C
@@ -116,10 +112,6 @@ fuchsia/drivers/emac/msd-arm-mali
 fuchsia/drivers/emac/msd-vsi-vip
 	git_revision:072c166c46bb2c42aac09fb3157f6bb282b5d9d7
 	iPePkU2RPTHftSuIbbaZkb3mFPYjSNvn50kDORq7YDIC
-
-fuchsia/drivers/emac/realtek-8211f
-	git_revision:072c166c46bb2c42aac09fb3157f6bb282b5d9d7
-	5P2NgZfZNUq2n8CPavznufRok8Bsok8upxO1zk7MaN4C
 
 fuchsia/drivers/emac/ti-tca6408a
 	git_revision:072c166c46bb2c42aac09fb3157f6bb282b5d9d7
@@ -144,7 +136,3 @@ fuchsia/drivers/emac/vim3-mcu
 fuchsia/drivers/emac/vim3-pwm-backlight
 	git_revision:072c166c46bb2c42aac09fb3157f6bb282b5d9d7
 	AKF_FjdbcBWeL6k5M9lh6LpMp9Ogj6CIyAknUW537GoC
-
-fuchsia/drivers/emac/xhci
-	git_revision:072c166c46bb2c42aac09fb3157f6bb282b5d9d7
-	_kWJNLl96_xf23sLYtuxFSAu5r6QyEIuAw5pSFjnPCsC

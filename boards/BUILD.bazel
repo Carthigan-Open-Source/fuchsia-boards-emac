@@ -38,19 +38,16 @@ DRIVER_TO_PATH_DICT = {
     "@emac//:amlogic-display/package.far": "amlogic-display",
     "@emac//:dwc2/package.far": "dwc2",
     "@emac//:dwmac/package.far": "dwmac",
-    "@emac//:fake-battery/fake-battery.far": "fake_battery",
     "@emac//:focaltech/package.far": "focaltech",
     "@emac//:fusb302/package.far": "fusb302",
     "@emac//:msd-arm-mali/msd-arm-mali.far": "msd_arm",
     "@emac//:msd-vsi-vip/msd-vsi-vip.far": "libmsd_vsi",
-    "@emac//:realtek-8211f/package.far": "realtek-8211f",
     "@emac//:ti-tca6408a/package.far": "ti-tca6408a",
     "@emac//:vim3-clk/bazel_package.far": "vim3-clk",
     "@emac//:vim3-devicetree/bazel_package.far": "vim3-devicetree",
     "@emac//:vim3-display-detect/package.far": "vim3-display-detect",
     "@emac//:vim3-mcu/package.far": "vim3-mcu",
     "@emac//:vim3-pwm-backlight/package.far": "vim3-pwm-backlight",
-    "@emac//:xhci/package.far": "xhci",
 }
 
 [
@@ -67,7 +64,6 @@ DRIVER_TO_PATH_DICT = {
 BASE_DRIVERS = [
     "msd_arm",
     "libmsd_vsi",
-    "fake_battery",
 ]
 
 fuchsia_board_input_bundle(
@@ -174,11 +170,15 @@ fuchsia_board_configuration(
     provided_features = [
         "fuchsia::bt_transport_uart",
         "fuchsia::bus_pci",
-        "fuchsia::driver_framework_v2_support",
+        "fuchsia::fake_battery",
         "fuchsia::fan",
         "fuchsia::mali_gpu",
+        "fuchsia::paver",
         "fuchsia::pmm_checker",
+        "fuchsia::real_time_clock",
+        "fuchsia::realtek_8211f",
         "fuchsia::usb_peripheral_support",
         "fuchsia::wlan_fullmac",
+        "fuchsia::xhci",
     ],
 )

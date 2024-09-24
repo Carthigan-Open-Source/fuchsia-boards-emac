@@ -61,19 +61,16 @@ rollers: [
                 "fuchsia/drivers/emac/amlogic-display",
                 "fuchsia/drivers/emac/dwc2",
                 "fuchsia/drivers/emac/dwmac",
-                "fuchsia/drivers/emac/fake-battery",
                 "fuchsia/drivers/emac/focaltech",
                 "fuchsia/drivers/emac/fusb302",
                 "fuchsia/drivers/emac/msd-arm-mali",
                 "fuchsia/drivers/emac/msd-vsi-vip",
-                "fuchsia/drivers/emac/realtek-8211f",
                 "fuchsia/drivers/emac/ti-tca6408a",
                 "fuchsia/drivers/emac/vim3-clk",
                 "fuchsia/drivers/emac/vim3-devicetree",
                 "fuchsia/drivers/emac/vim3-display-detect",
                 "fuchsia/drivers/emac/vim3-mcu",
-                "fuchsia/drivers/emac/vim3-pwm-backlight",
-                "fuchsia/drivers/emac/xhci"
+                "fuchsia/drivers/emac/vim3-pwm-backlight"
             ]
           },
           {
