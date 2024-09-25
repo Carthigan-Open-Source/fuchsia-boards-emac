@@ -170,10 +170,10 @@ fuchsia_board_configuration(
     provided_features = [
         "fuchsia::bt_transport_uart",
         "fuchsia::bus_pci",
+        "fuchsia::driver_framework_v2_support",
         "fuchsia::fake_battery",
         "fuchsia::fan",
         "fuchsia::mali_gpu",
-        "fuchsia::paver",
         "fuchsia::pmm_checker",
         "fuchsia::real_time_clock",
         "fuchsia::realtek_8211f",
