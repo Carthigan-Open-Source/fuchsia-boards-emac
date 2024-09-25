@@ -6,6 +6,7 @@ load(
     "@fuchsia_sdk//fuchsia:assembly.bzl",
     "fuchsia_board_configuration",
     "fuchsia_board_input_bundle",
+    "fuchsia_prebuilt_board_input_bundle",
     "fuchsia_prebuilt_package",
 )
 
@@ -115,6 +116,12 @@ fuchsia_board_input_bundle(
     ],
 )
 
+fuchsia_prebuilt_board_input_bundle(
+    name = "paver",
+    config = "@vim3_board//:input_bundles/paver/board_input_bundle.json",
+    files = "@vim3_board//:all_files",
+)
+
 fuchsia_board_configuration(
     name = "emac",
     board_input_bundles = [
@@ -122,6 +129,7 @@ fuchsia_board_configuration(
         ":board_driver",
         ":vulkan_arm_mali",
         ":rtc",
+        ":paver",
     ],
     board_name = "vim3",
     devicetree = "@minimal_bundles//:built/artifacts/obj/devicetree/vim3.dtb",
@@ -170,7 +178,7 @@ fuchsia_board_configuration(
     provided_features = [
         "fuchsia::bt_transport_uart",
         "fuchsia::bus_pci",
-        "fuchsia::driver_framework_v2_support",
+        "fuchsia::paver",
         "fuchsia::fake_battery",
         "fuchsia::fan",
         "fuchsia::mali_gpu",
