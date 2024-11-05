@@ -33,7 +33,7 @@ fuchsia_assembly_configuration_cipd_release(
 fuchsia_file_cipd_release(
     name = "devicetree_release",
     files = [
-        "@minimal_bundles//:built/artifacts/obj/devicetree/vim3.dtb",
+        "@vim3_board//:devicetree/vim3.dtb",
     ],
     pkg_name = "fuchsia/assembly/board_input_bundles/emac/devicetree",
 )

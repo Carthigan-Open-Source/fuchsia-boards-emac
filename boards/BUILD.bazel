@@ -132,7 +132,7 @@ fuchsia_board_configuration(
         ":paver",
     ],
     board_name = "vim3",
-    devicetree = "@minimal_bundles//:built/artifacts/obj/devicetree/vim3.dtb",
+    devicetree = "@vim3_board//:devicetree/vim3.dtb",
     filesystems = {
         "zbi": {
             "compression": "zstd.max",
