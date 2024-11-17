@@ -2,137 +2,137 @@
 # Do not modify manually. All changes will be overwritten.
 
 fuchsia/drivers/emac/adc-buttons
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	DfQW0PNSxdIjNwX6MSrIIlU3MesrSdJ0mAjMWvTjkaAC
 
 fuchsia/drivers/emac/aml-canvas
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	yAzfFVTVw7PpERiVqkanSOUwJ5Rpp0X7G2sfUcuQfM4C
 
 fuchsia/drivers/emac/aml-cpu
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	rzYAtiiboSbj2v5pbn0Qbfea4AzDyZFvkTDxqr07nNEC
 
 fuchsia/drivers/emac/aml-ethernet
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	JOTFj_-6XYrPMYpbeODnldTGzhHkd6dByhZlJV8Fw6wC
 
 fuchsia/drivers/emac/aml-g12-composite
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	AshUmyJlpO53xoYjo9WBrhpLqaa2fzmAM0J_OQRPebsC
 
 fuchsia/drivers/emac/aml-gpio
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	krYYU1g6Ex6RCLwk8S8kWRu4DSqWWiTvakEOC1B2-_UC
 
 fuchsia/drivers/emac/aml-gpu-package
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	gJvY95XzfXdjjtal519_6L60WUbcLLShAYHdIGiS27sC
 
 fuchsia/drivers/emac/aml-hrtimer
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	dd3u5zT2iJa5-dFrysciBq9GcLR4YmPvWmQLUSe1WNkC
 
 fuchsia/drivers/emac/aml-i2c
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	cH5nPwmXni8J726N3zHkqamMh1vRBFL7lqHu41fMdCgC
 
 fuchsia/drivers/emac/aml-meson-power
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	mHMqBUFUFbLz7y5DxjU1UsdjMyEfbODC7BjoX7AIVuwC
 
 fuchsia/drivers/emac/aml-nna
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	I64JKPT1zmYhbg_3HtAxXyGUPwj_uzuybnl0jZX30eQC
 
 fuchsia/drivers/emac/aml-pwm
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	cJtKQj7LxJ7GsbPnl1nfWCbqVwaqhczJ1lKXvg_qRkgC
 
 fuchsia/drivers/emac/aml-pwm-init
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	y8RFndyEaQxsT4qORiND8En2E6dzmb9X_-xR4LdKTo4C
 
 fuchsia/drivers/emac/aml-pwm-regulator
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	vheff9KbDJuWj9tqKxlvPLSzI7CtQzNIA0rbnBz89UsC
 
 fuchsia/drivers/emac/aml-saradc
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	DSlKGEavRj1r7hKY8QbSSCWId214Kwf70RuInyzRYNYC
 
 fuchsia/drivers/emac/aml-sdmmc
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	GbL6H66fvY3_v4DXQv1fEJutg_amdhkZC2e4sp9clb0C
 
 fuchsia/drivers/emac/aml-suspend
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	XrxsGWrM2zeW96TTToDNwoovQE_7MJNjcN6ufoqwyswC
 
 fuchsia/drivers/emac/aml-thermal
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	gGE1BCsIShcR2hMU2etwLiIU_6nAhxnlHGwfUIcBJBsC
 
 fuchsia/drivers/emac/aml-trip
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	ljQ2ZLsYvv_ojDZBuSa2neKfuN30lljFqtwHSkQ8tqIC
 
 fuchsia/drivers/emac/aml-uart-dfv2
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	v-VPowm0-3HAqklnIolO3kUN3haO8Fg36jGT_IysFxgC
 
 fuchsia/drivers/emac/aml-usb-phy
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	5mN7itnnaW7GcH9jY2AGaqdI-HfOln2VGmXztz1jRioC
 
 fuchsia/drivers/emac/amlogic-display
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	VJ1ZhtIMTCp2VArX-CbHoLuZ8cwNWesGep7xOprOZPkC
 
 fuchsia/drivers/emac/dwc2
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	dl8TDVkS_0B5HATbYhHBHJzpgDUHO6BtFbSx8XYFpqoC
 
 fuchsia/drivers/emac/dwmac
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	kUBI6XmIuAPw1UQDnqqdGs3Mw5kkzN2ALCkZdGR7i9AC
 
 fuchsia/drivers/emac/focaltech
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	fj0KaWKm8i9s9AzB1O5gnpHC4kUu4W4hdM0enjjUuG8C
 
 fuchsia/drivers/emac/fusb302
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	ll8yxXyIkS8CW8BAorD4WhGaP40lf9rBOZlm-LEA4msC
 
 fuchsia/drivers/emac/msd-arm-mali
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	zjSzknU4e4Sdd40AQgt3QFYYQm9giCiIBp8_PX1BBg8C
 
 fuchsia/drivers/emac/msd-vsi-vip
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	PHrEk38zA03OOXfsUEPosU4QuG6OmITluNc3At1yv64C
 
 fuchsia/drivers/emac/ti-tca6408a
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	Y2d9iDVXwYRjyU8bwYUpZs_uvqsSB1SalH6oULHwN9wC
 
 fuchsia/drivers/emac/vim3-clk
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	67Rw3SDymv207LqHZqE16mrEcUCMc_soPhEaAd4zMrcC
 
 fuchsia/drivers/emac/vim3-devicetree
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	WbaGpf7Kj3rq8F9aVjHtEwp-STp_VowCEJj0NTg-W68C
 
 fuchsia/drivers/emac/vim3-display-detect
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	QQSPZHOpLwUkNbxVruyQosDB-xflewZE_yrLGDbvB4YC
 
 fuchsia/drivers/emac/vim3-mcu
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	aXvIEiRCL3OwEn6Q_9C7tKd7QWQ-zcOxSDTxSGPX6dcC
 
 fuchsia/drivers/emac/vim3-pwm-backlight
-	git_revision:22e84c6bf235319c31d47c7deabfeb34ea3fa36f
+	git_revision:99f17c718f18f68ba569aac54433be3591289d0c
 	soRMu2QwbK65GGlU52txdkfi_AYYe0Ak1YB6nf5cavUC
