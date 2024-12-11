@@ -62,7 +62,7 @@ rollers: [
                 "fuchsia/drivers/emac/aml-suspend",
                 "fuchsia/drivers/emac/aml-thermal",
                 "fuchsia/drivers/emac/aml-trip",
-                "fuchsia/drivers/emac/aml-uart-dfv2",
+                "fuchsia/drivers/emac/aml-uart",
                 "fuchsia/drivers/emac/aml-usb-phy",
                 "fuchsia/drivers/emac/amlogic-display",
                 "fuchsia/drivers/emac/dwc2",
@@ -94,6 +94,10 @@ rollers: [
           {
             path: "manifests/vim3_partitions.ensure"
             packages: ["fuchsia/assembly/partitions/vim3"]
+          },
+          {
+            path: "manifests/rules_fuchsia.ensure"
+            packages: ["fuchsia/development/rules_fuchsia"]
           }
         ]
         # TODO(https://fxbug.dev/358694765): Switch to `version` once the

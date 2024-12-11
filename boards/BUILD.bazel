@@ -34,7 +34,7 @@ DRIVER_TO_PATH_DICT = {
     "@emac//:aml-suspend/package.far": "aml-suspend",
     "@emac//:aml-thermal/package.far": "aml-thermal",
     "@emac//:aml-trip/package.far": "aml-trip",
-    "@emac//:aml-uart-dfv2/package-dfv2.far": "aml-uart-dfv2",
+    "@emac//:aml-uart/package.far": "aml-uart",
     "@emac//:aml-usb-phy/bazel_package.far": "aml-usb-phy",
     "@emac//:amlogic-display/package.far": "amlogic-display",
     "@emac//:dwc2/package.far": "dwc2",
