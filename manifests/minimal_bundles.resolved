@@ -2,5 +2,5 @@
 # Do not modify manually. All changes will be overwritten.
 
 fuchsia/assembly/inputs/minimal.arm64
-	git_revision:45d9c6a18b0a385cfda6b02071bde33da74a0c4b
+	git_revision:a4cade8d5eafed348efd3ca03578a5c2005035d1
 	D7OsRla6bUenag_67lMQ_f8hXRljQPuAnh_VGNYeiQUC

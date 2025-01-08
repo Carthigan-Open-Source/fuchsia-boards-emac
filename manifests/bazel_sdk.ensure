@@ -1,3 +1,3 @@
 $ResolvedVersions bazel_sdk.resolved
 $VerifiedPlatform linux-amd64 mac-amd64
-fuchsia/sdk/core/fuchsia-bazel-rules/${os=linux}-${arch} git_revision:45d9c6a18b0a385cfda6b02071bde33da74a0c4b
+fuchsia/sdk/core/fuchsia-bazel-rules/${os=linux}-${arch} git_revision:a4cade8d5eafed348efd3ca03578a5c2005035d1
