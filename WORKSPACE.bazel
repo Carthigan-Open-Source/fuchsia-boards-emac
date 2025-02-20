@@ -136,7 +136,21 @@ cipd_repository(
     name = "vim3_board",
     cipd_bin = "@cipd_tool//:cipd",
     ensure_file = "//manifests:vim3_board.ensure",
-    exports_files = True,
+    build_file_content = """
+package(default_visibility = ["//visibility:public"])
+
+# We only need export the devicetree dtb here
+exports_files(
+    ["devicetree/vim3.dtb"],
+)
+
+filegroup(
+    name = "paver",
+    srcs = glob(
+        ["input_bundles/paver/**/*"],
+    )
+)
+"""
 )
 
 cipd_repository(

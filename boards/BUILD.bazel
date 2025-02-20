@@ -31,7 +31,7 @@ DRIVER_TO_PATH_DICT = {
     "@emac//:aml-pwm/package.far": "aml-pwm",
     "@emac//:aml-saradc/package.far": "aml-saradc",
     "@emac//:aml-sdmmc/package.far": "aml-sdmmc",
-    "@emac//:aml-suspend/package.far": "aml-suspend",
+    "@emac//:generic-suspend/package.far": "generic-suspend",
     "@emac//:aml-thermal/package.far": "aml-thermal",
     "@emac//:aml-trip/package.far": "aml-trip",
     "@emac//:aml-uart/package.far": "aml-uart",
@@ -118,8 +118,7 @@ fuchsia_board_input_bundle(
 
 fuchsia_prebuilt_board_input_bundle(
     name = "paver",
-    config = "@vim3_board//:input_bundles/paver/board_input_bundle.json",
-    files = "@vim3_board//:all_files",
+    files = "@vim3_board//:paver",
 )
 
 fuchsia_board_configuration(

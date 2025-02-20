@@ -41,12 +41,10 @@ fuchsia_product_configuration(
             },
         },
         "product": {
-            "build_info": {
-                "name": "minimal",
-                "version": "LABEL(version_file.txt)",
-                "jiri_snapshot": "LABEL(jiri_snapshot.xml)",
-                "latest_commit_date": "LABEL(version_file.txt)",
-                "minimum_utc_stamp": "LABEL(version_file.txt)",
+            "info": {
+                "name": "reference",
+                "model": "reference",
+                "manufacturer": "Fuchsia",
             },
         },
     },
