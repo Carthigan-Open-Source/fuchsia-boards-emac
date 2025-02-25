@@ -59,7 +59,7 @@ rollers: [
                 "fuchsia/drivers/emac/aml-pwm-regulator",
                 "fuchsia/drivers/emac/aml-saradc",
                 "fuchsia/drivers/emac/aml-sdmmc",
-                "fuchsia/drivers/emac/aml-suspend",
+                "fuchsia/drivers/emac/generic-suspend",
                 "fuchsia/drivers/emac/aml-thermal",
                 "fuchsia/drivers/emac/aml-trip",
                 "fuchsia/drivers/emac/aml-uart",
