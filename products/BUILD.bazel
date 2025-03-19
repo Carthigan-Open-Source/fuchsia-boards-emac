@@ -65,7 +65,6 @@ genrule(
 
 fuchsia_product_bundle(
     name = "minimal.emac",
-    board_name = "emac",
     main = ":minimal.emac.image",
     partitions_config = "//boards/partitions:vim3",
     product_bundle_name = "minimal.emac",
