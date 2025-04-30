@@ -2,137 +2,137 @@
 # Do not modify manually. All changes will be overwritten.
 
 fuchsia/drivers/emac/adc-buttons
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	PGGFXq3zieZN20plTUuTVBjuR_wFmn-LJHP-cOTV7G4C
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	fMwsQYUEn6VYx7RnyZqcYneZGZiSSNUO1Au9Jtb0udIC
 
 fuchsia/drivers/emac/aml-canvas
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	aPgPFKfk07zLfLaglKI_w2njdriCqgOGYuJV2Hh_7pMC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	glt6caJd7ih-ubD8wOd-iEzADfZh4NQXpMrYPQD2968C
 
 fuchsia/drivers/emac/aml-cpu
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	s96T7ZiD9iA7t-gZLFRh3hExGa-ATDjo_GIB5636w6sC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	8D_Lcmdw4S8kSo6PeKkjNSxHF-Y-bzGw2YUA5YVvHmQC
 
 fuchsia/drivers/emac/aml-ethernet
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	3wDVMFN9rbcVI7gXcoCw_7gCqh-1f6iqmn_mVXA8xZQC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	uiuRQsXjJGtwPDCJvH-qfAp9cUWzTyxWyLDjK6_yucgC
 
 fuchsia/drivers/emac/aml-g12-composite
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	hSi62kRzQdZFbhWFi_rYGWiASkjS__e2kvWpp0UWjTQC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	V6K7u0D4vWGjX5xA87-3AUC9mTa3Cm-rd5bgkuBkTN0C
 
 fuchsia/drivers/emac/aml-gpio
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	kAd2SdDF0Zn5bNQotzJWeLhmzVbJmOXu863RXtD8QzcC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	0nBFP2verzluGCW8Aoq142y9EOpran9TDlT2Dr-FinsC
 
 fuchsia/drivers/emac/aml-gpu-package
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	lM3wFZwB8Dn-RBCHTiE_FcHMcMljyHEiGHPKLyKVjdYC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	ZFtG1bJp_uRu_nYhAAMVPi0eA40n5NmWv6P1dWsLxmsC
 
 fuchsia/drivers/emac/aml-hrtimer
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	Uwh3rhTYRce4NOl-bf-WZJPOfwMl_cXw6GVgiesMoOMC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	k1BAGlSnyMojtCQBMDCWJviLYo1967q5XqbTr3xyVrIC
 
 fuchsia/drivers/emac/aml-i2c
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	Qc0yZv-OGm62smBcDr3MK9Uurlq8lFhCOFkQB3cJKW0C
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	xwW0iOLmEOi-6nJXQibX4C_VFhTaQCR9P3tSN30V8DYC
 
 fuchsia/drivers/emac/aml-meson-power
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	NeXen69HUlWSuqsUpwNz5rD6SPF9zMg82b3hX4B_yZ4C
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	Ky19n8Ay1cFozfcgkqwuIb1Tf4N8KM4JMxtNUbQMa2AC
 
 fuchsia/drivers/emac/aml-nna
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	S2KAiZG_dsy3OYa2zjjrLybc0MDLhQi-qBA2kGK9VIoC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	IVYRR7NlsLk00zYn8Q7o2_6Qw2vyzq6bkF5BfUpzVDYC
 
 fuchsia/drivers/emac/aml-pwm
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	3GOW2PviCa4PamL_2WSVqexoJaYfFs_mQzRJdGijKmsC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	nOs_lG-CAS4iZ60NagVItziJY38VzkMR36emlnYmAW0C
 
 fuchsia/drivers/emac/aml-pwm-init
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	wRJ_bSgryY4B4tUsEUk2Si46fZTaezN4_NiwZZ3ottMC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	jx8prJWNrCqq02osGuOzRxP4O0sGRQOjdr_SnAWieg0C
 
 fuchsia/drivers/emac/aml-pwm-regulator
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	yYw05T-AbgnZ9S5eg1hRiYRcHyYNR1ZNU-1ljt7KxMYC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	CfB34q-uN_DFUc3Mapcanu3RR7MMZgqov105Ch9uEFIC
 
 fuchsia/drivers/emac/aml-saradc
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	2fpZkZTCU-u_qq-IgcGQkFM2zAxVr7eWE-pvBk2L5EIC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	zwnixhXjZFauMy7lSyOTX-IjpucCnX5kN81Mfl0EldoC
 
 fuchsia/drivers/emac/aml-sdmmc
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	fhSxTb9rNripB_B9Dcc1scYJPw5FbNafC6fdzf-5QHYC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	NIY0Qc-YzIiAsdkLJeM7xaY1_rCbw5Z42_waLnamCOkC
 
 fuchsia/drivers/emac/aml-thermal
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	FT4OFq5IILaRBB1k_jRXJjGhE4YEv8fM2Fep20nVauYC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	GhspWrbFJ98z6kSOjXMQhgwr89rGAzlZ4YtPRwQG-KEC
 
 fuchsia/drivers/emac/aml-trip
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	2_9F9u6TZDuz4-YNW0oib9qnhLMfSf8-6KyacRnCFosC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	Kc36UMVrvhYpU19TrWFOlIS7AhvyVDLySp-8F6j4LqsC
 
 fuchsia/drivers/emac/aml-uart
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	rSsxTfI9u_zQxUD4NU2C-YQ7s11k0z_a4NZGZZqFkb0C
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	ndt-lkONTg5UT7qu0FRTeQUZa2VRPQPKRB0zigv7idsC
 
 fuchsia/drivers/emac/aml-usb-phy
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	XO30-entXpV4k1h_o8GddsR00tCV-5rK4ila4nrQJcQC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	9S_MwXFgoQTKTPxU-0jM_Qe7ECzx16sX7aFc8LNDWqoC
 
 fuchsia/drivers/emac/amlogic-display
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	CgzpHhIEjX6m220c4CtPcnmYUW7E64dfU4mNw2IfW3cC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	H-N2K2pyV-Hauc95jDLM5ZWUKAm31cBopF6SmhkJaREC
 
 fuchsia/drivers/emac/dwc2
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	pS3kOC7n4ma-0nA0_TO40QTX9r4HUc56lpTtJhAz8zEC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	wwvKz6RT0Vg57p8GRt2mSW9pgBQl5HlsTlNQUUHDlxsC
 
 fuchsia/drivers/emac/dwmac
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	-N_w1oYL5NMCoHup94X_yPEkRhlQq0LL0oIEkKgwNnMC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	rWaS5XVPtGNyNGiZl3zQxNwFsFJZCJ7EZCLi3qcvKlYC
 
 fuchsia/drivers/emac/focaltech
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	h-apzfMP4ErYYu5CESb_sATK2mFtrTkpz9gf82qJwY0C
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	x2fYFmpyp1xmuWHMO0Pfxs-39RXha-7LleaDSIGnWLUC
 
 fuchsia/drivers/emac/fusb302
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	QsL3RyeIJCAb-iQ4h6BcoiZlkrxSXPQgxwnph9xSv94C
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	iD9xQmygVzZSmesiKegO4iNTtkzg8idaJVbY_QooUTgC
 
 fuchsia/drivers/emac/generic-suspend
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	pnRtQ1fpOhomDjRevqI0o5pwjdyAh8YuIJ4JC_55e10C
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	OZH4FE9MGTDjfZ2pZzZxd0q9q6BBc0YxHEXXqfP3b48C
 
 fuchsia/drivers/emac/msd-arm-mali
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	aSAstYDDisCCXI4eXeZsTjQpEJmi3icSSgBafqtWc2gC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	1QrnntCQsivFJ51CUO0vzoaZE0Ce69eebC0PrB3cCyMC
 
 fuchsia/drivers/emac/msd-vsi-vip
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	JLaRt0_lKzbscDwDN8_r_7uAqfvDEQYUFm_RJKD0-U4C
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	4uATjvq43JVxS8j0pxegOx-mudCey0NoVrz0RMjNO_cC
 
 fuchsia/drivers/emac/ti-tca6408a
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	A738xsQBLdtdCQ4HJCIwf-b1vaLfbIutU_CcMuTfzCMC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	DbhxgpA-h23l5cPIwoGEV9u7X850b9wuReV7U8_J2bIC
 
 fuchsia/drivers/emac/vim3-clk
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	uTvz8vf7C_Tjz3dbfrqaRI9B23xzphh_J_GmgMKR-ngC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	R62tRVJO0kdlEnNxx9ujBChhwvc2zHQ8KLDz_4bX43AC
 
 fuchsia/drivers/emac/vim3-devicetree
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	KvTrJAPvOz6wVEiG84FRmQ7fLPqspKjSC4aSvxFhqXEC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	tllSkm3FqXKaylpCJTYaPwrSDb8nVEDewkNg5DH4Ke8C
 
 fuchsia/drivers/emac/vim3-display-detect
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	D3SV7Yr_d6YwfhFgoEbNiMQxU3er8Bb03u6dFISanWAC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	EAU8svzhP-8GXz4eZXK48VFFQwvWi-4BuMigszPoaGYC
 
 fuchsia/drivers/emac/vim3-mcu
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	qDPkSNhyCzvz_2TF6n4-UZid2NJtHdL_JwrK2Cye0kUC
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	EHinjTpGoTOn7t8xeCg9mfpjYbLMj0yKSgt7A0Yz0loC
 
 fuchsia/drivers/emac/vim3-pwm-backlight
-	git_revision:ffac54080bcf523c8047180286820a28241f7281
-	wAwxHfyepXvwmhwO7EG1WdNEQz6AEPQDXc4rp-m-EG4C
+	git_revision:4587a7f7e274f182435e7800e298d5459f0a3f4e
+	rimPCOglmw2NUT-Xh7vq47WVcYLbADxVgzSowHfvU3UC
