@@ -19,6 +19,13 @@ load("@bazel_skylib//:workspace.bzl", "bazel_skylib_workspace")
 
 bazel_skylib_workspace()
 
+# TODO(https://fxbug.dev/308624902): This is currently needed for @fuchsia_infra for now, but should
+# be removed once the bzlmod migration is complete.
+local_repository(
+    name = "rules_cc",
+    path = "third_party/rules_cc",
+)
+
 # Set up a hermetic python toolchain.
 local_repository(
     name = "rules_python",
