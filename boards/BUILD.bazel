@@ -78,6 +78,7 @@ fuchsia_board_input_bundle(
         for driver in DRIVER_TO_PATH_DICT.values()
         if driver != "vim3-devicetree" and driver not in BASE_DRIVERS
     ],
+    version = "HEAD",
 )
 
 fuchsia_board_input_bundle(
@@ -87,6 +88,7 @@ fuchsia_board_input_bundle(
     ],
     power_manager_config = "config/power_manager_config.json5",
     thermal_config = "config/thermal_config.json5",
+    version = "HEAD",
 )
 
 fuchsia_prebuilt_package(
@@ -99,6 +101,7 @@ fuchsia_board_input_bundle(
     base_packages = [
         ":vulkan_arm_mali_driver",
     ],
+    version = "HEAD",
 )
 
 fuchsia_prebuilt_package(
@@ -114,6 +117,7 @@ fuchsia_board_input_bundle(
     base_driver_packages = [
         ":rtc_driver",
     ],
+    version = "HEAD",
 )
 
 fuchsia_prebuilt_board_input_bundle(
@@ -188,4 +192,5 @@ fuchsia_board_configuration(
         "fuchsia::wlan_fullmac",
         "fuchsia::xhci",
     ],
+    version = "HEAD",
 )

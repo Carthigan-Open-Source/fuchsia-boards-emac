@@ -15,15 +15,6 @@ rollers: [
     },
     {
       submodule: {
-        path: "third_party/platforms"
-        ref: "refs/heads/upstream/main"
-      }
-      notify_emails: [
-          "fuchsia-sdk-experiences+notify@google.com"
-      ]
-    },
-    {
-      submodule: {
         path: "third_party/rules_license"
       }
       notify_emails: ["fuchsia-sdk-experiences+notify@google.com"]
@@ -90,10 +81,6 @@ rollers: [
           {
             path: "manifests/vim3_board.ensure"
             packages: ["fuchsia/assembly/boards/vim3"]
-          },
-          {
-            path: "manifests/vim3_partitions.ensure"
-            packages: ["fuchsia/assembly/partitions/vim3"]
           },
           {
             path: "manifests/rules_fuchsia.ensure"
