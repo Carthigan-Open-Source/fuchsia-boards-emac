@@ -58,8 +58,8 @@ fuchsia_test_group(
 fuchsia_builder_group(
     name = "infra",
     build_only = [
-      #TODO migrate the vim3 back to test_groups when infra runs are more stable
-      ":tests_vim3"
+        #TODO migrate the vim3 back to test_groups when infra runs are more stable
+        ":tests_vim3",
     ],
     test_groups = [
         #":tests_vim3",
