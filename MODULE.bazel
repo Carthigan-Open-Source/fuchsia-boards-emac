@@ -1,0 +1,144 @@
+# Copyright 2026 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+module(
+    name = "emac_board",
+    version = "0.0.1",
+)
+
+bazel_dep(name = "fuchsia_infra")
+local_path_override(
+    module_name = "fuchsia_infra",
+    path = "third_party/fuchsia-infra-bazel-rules",
+)
+
+# BCR dependencies.
+bazel_dep(name = "googletest", version = "1.17.0", repo_name = "com_google_googletest")
+bazel_dep(name = "platforms", version = "1.0.0")  # Used by @fuchsia_clang transitively.
+bazel_dep(name = "rules_cc", version = "0.2.14")
+
+# Replace the fake (stub) `@fuchsia_sdk` in googletest with our real `@fuchsia_sdk` instance.
+fake_fuchsia_sdk_extension = use_extension("@com_google_googletest//:fake_fuchsia_sdk.bzl", "fuchsia_sdk")
+
+override_repo(fake_fuchsia_sdk_extension, "fuchsia_sdk")
+
+# Setup CIPD.
+cipd_tool_repository = use_repo_rule("@fuchsia_infra//cipd:defs.bzl", "cipd_tool_repository")
+
+cipd_tool_repository(name = "cipd_tool")
+
+cipd_repository = use_repo_rule("@fuchsia_infra//cipd:defs.bzl", "cipd_repository")
+
+cipd_ext = use_extension("@fuchsia_infra//cipd:defs.bzl", "cipd_ext")
+
+# Fuchsia dependencies.
+cipd_ext.repository(
+    name = "rules_fuchsia",
+    ensure_file = "//manifests:rules_fuchsia.ensure",
+)
+use_repo(cipd_ext, "rules_fuchsia")
+
+cipd_ext.repository(
+    name = "fuchsia_sdk",
+    ensure_file = "//manifests:bazel_sdk.ensure",
+)
+use_repo(cipd_ext, "fuchsia_sdk")
+
+fuchsia_clang_ext = use_extension("@fuchsia_infra//:extensions.bzl", "fuchsia_clang_ext")
+fuchsia_clang_ext.cipd_ensure(
+    ensure_file = "//manifests:clang.ensure",
+)
+use_repo(fuchsia_clang_ext, "fuchsia_clang")
+
+fuchsia_products_repository = use_repo_rule("@rules_fuchsia//fuchsia:products.bzl", "fuchsia_products_repository")
+
+fuchsia_products_repository(
+    name = "fuchsia_products",
+    cipd_bin = "@cipd_tool//:cipd",
+    ensure_file = "//manifests:product_bundles.ensure",
+)
+
+# Assembly Artifacts.
+# This include partitions configs, boards, and platform assembly input bundles.
+# These are used to assemble a test product.
+cipd_repository(
+    name = "vim3_partitions",
+    content_root = "config",
+    ensure_file = "//manifests:vim3_partitions.ensure",
+    exports_files = True,
+)
+
+cipd_repository(
+    name = "vim3_board",
+    build_file_content = """
+package(default_visibility = ["//visibility:public"])
+
+# We only need export the devicetree dtb here
+exports_files(
+    ["devicetree/vim3.dtb"],
+)
+
+filegroup(
+    name = "paver",
+    srcs = glob(
+        ["input_bundles/paver/**/*"],
+    )
+)
+""",
+    ensure_file = "//manifests:vim3_board.ensure",
+)
+
+cipd_repository(
+    name = "fuchsia_platform",
+    ensure_file = "//manifests:fuchsia_platform.ensure",
+    exports_files = True,
+)
+
+cipd_repository(
+    name = "minimal_bundles",
+    ensure_file = "//manifests:minimal_bundles.ensure",
+    exports_files = True,
+)
+
+cipd_repository(
+    name = "rtc",
+    ensure_file = "//manifests:rtc.ensure",
+    exports_files = True,
+)
+
+cipd_repository(
+    name = "mali_gpu",
+    ensure_file = "//manifests:mali_gpu.ensure",
+    exports_files = True,
+)
+
+cipd_repository(
+    name = "emac",
+    ensure_file = "//manifests:emac.ensure",
+    exports_files = True,
+)
+
+# Register toolchains.
+# Fuchsia SDK toolchain.
+fuchsia_toolchain_repo = use_repo_rule("@rules_fuchsia//fuchsia/workspace:register_fuchsia_sdk_toolchain.bzl", "fuchsia_toolchain_decl")
+
+fuchsia_toolchain_repo(
+    name = "fuchsia_sdk_toolchain",
+    toolchain_path = "@fuchsia_sdk//:fuchsia_toolchain_info",
+)
+
+register_toolchains("@fuchsia_sdk_toolchain//:all")
+
+# Target cpp toolchain.
+register_toolchains("@fuchsia_clang//:all")
+
+# Host cpp toolchain.
+fuchsia_clang_host_toolchain_repo = use_repo_rule("@fuchsia_infra//infra:host_toolchains.bzl", "fuchsia_clang_host_toolchain_repo")
+
+fuchsia_clang_host_toolchain_repo(name = "host_clang_toolchain")
+
+register_toolchains("@host_clang_toolchain//:all")
+
+# Shac
+use_repo(cipd_ext, "shac")

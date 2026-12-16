@@ -1,0 +1,73 @@
+# Copyright 2024 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+load(
+    "@rules_fuchsia//fuchsia:assembly.bzl",
+    "BUILD_TYPES",
+    "INPUT_DEVICE_TYPE",
+    "fuchsia_product",
+    "fuchsia_product_bundle",
+    "fuchsia_product_configuration",
+)
+
+package(default_visibility = ["//visibility:public"])
+
+exports_files(
+    glob(
+        ["*"],
+    ),
+)
+
+fuchsia_product_configuration(
+    name = "product_config",
+    product_config_json = {
+        "platform": {
+            "build_type": BUILD_TYPES.ENG,
+            "fonts": {
+                "enabled": False,
+            },
+            "icu": {
+                "revision": "default",
+            },
+            "ui": {
+                "supported_input_devices": [
+                    INPUT_DEVICE_TYPE.BUTTON,
+                    INPUT_DEVICE_TYPE.TOUCHSCREEN,
+                ],
+            },
+            "development_support": {
+                "include_netsvc": True,
+            },
+        },
+        "product": {
+            "info": {
+                "name": "reference",
+                "model": "reference",
+                "manufacturer": "Fuchsia",
+            },
+        },
+    },
+)
+
+fuchsia_product(
+    name = "minimal.emac.image",
+    board_config = "//boards:emac",
+    platform_artifacts = "//platform:platform_aibs",
+    product_config = ":product_config",
+)
+
+genrule(
+    name = "update_version_file",
+    outs = ["version_file.txt"],
+    cmd = "date +%s > $@",
+)
+
+fuchsia_product_bundle(
+    name = "minimal.emac",
+    main = ":minimal.emac.image",
+    product_bundle_name = "minimal.emac",
+    repository_keys = "//products/keys",
+    update_epoch = "1",
+    update_version_file = ":version_file.txt",
+)
